@@ -1,4 +1,5 @@
 """
+StayVista | Owner Success & Key Account Management Command Center
 
 
 Run:
@@ -147,6 +148,16 @@ div[data-testid="stVerticalBlockBorderWrapper"], [class*="st-key-panel"] {
 .badge { font-size:11px; font-weight:700; padding:3px 10px; border-radius:999px; white-space:nowrap; }
 .badge.Green { background:#DCFCE7; color:#15803D; } .badge.Amber { background:#FEF3C7; color:#B45309; }
 .badge.Red { background:#FEE2E2; color:#B91C1C; }
+
+/* Readability safeguards (keep text dark on light cards even if the viewer's browser/OS is in dark mode) */
+[data-testid="stMain"] h1, [data-testid="stMain"] h2, [data-testid="stMain"] h3,
+[data-testid="stMain"] h4, [data-testid="stMain"] h5 { color:#0F172A !important; }
+[data-testid="stExpander"] { background:#fff; border:1px solid #E2E8F0; border-radius:12px; }
+[data-testid="stExpander"] summary, [data-testid="stExpander"] summary * { color:#0F172A !important; }
+[data-testid="stExpander"] [data-testid="stMarkdownContainer"] * { color:#334155 !important; }
+[data-testid="stExpander"] [data-testid="stMarkdownContainer"] strong { color:#0F172A !important; }
+[data-testid="stMain"] [data-testid="stCaptionContainer"] * { color:#64748B !important; }
+[data-testid="stMain"] label p { color:#334155 !important; }
 </style>
 """
 st.markdown(CSS, unsafe_allow_html=True)
