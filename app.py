@@ -1,8 +1,5 @@
 """
-StayVista | Owner Success & Key Account Management Command Center
-===================================================================
-Streamlit + Plotly dashboard for monitoring owner health, app adoption,
-escalations, KAM performance and strategic project execution.
+
 
 Run:
     pip install -r requirements.txt
